@@ -8,7 +8,7 @@ up: "[[MCP Tools]]"
 # MCP - Admin Orgs
 
 - **Tools:** 0 (exposed: 0; the others via `run_vault_tool`)
-- **Requests only:** 51
+- **Requests only:** 63
 - **Instance:** `instance` parameter — notes tagged `atlassian/instance`
 - **Official documentation:** https://developer.atlassian.com/cloud/admin/organization/rest/
 
@@ -91,3 +91,18 @@ Legend: ✏️ writes data · 🔒 restricted (Connect/Forge app or OAuth) · �
 - **Admin Orgs - Get async unit job status** — `GET /v1/orgs/{orgId}/units/jobs/{jobId}` — Get async unit job status
 - **Admin Orgs - Get unit** — `GET /v1/orgs/{orgId}/units/{unitId}` — Get unit
 - **Admin Orgs - Update a Unit** — `PATCH /v1/orgs/{orgId}/units/{unitId}` — Update a Unit ✏️
+
+## Meters
+
+- **Admin Orgs - List meters** — `GET /v1/orgs/{orgId}/meters` — List meters
+- **Admin Orgs - Get a meter** — `GET /v1/orgs/{orgId}/meters/{meterId}` — Get a meter
+- **Admin Orgs - Get meter summary** — `GET /v1/orgs/{orgId}/meters/{meterId}/summary` — Get meter summary
+- **Admin Orgs - Read several accounts’ usage** — `POST /v1/orgs/{orgId}/meters/{meterId}/usage/search` — Read several accounts’ usage ✏️
+- **Admin Orgs - Read several accounts’ limits** — `POST /v1/orgs/{orgId}/meters/{meterId}/limits/search` — Read several accounts’ limits ✏️
+- **Admin Orgs - List account limits** — `GET /v1/orgs/{orgId}/meters/{meterId}/limits` — List account limits
+- **Admin Orgs - Set account limits in a batch** — `PUT /v1/orgs/{orgId}/meters/{meterId}/limits` — Set account limits in a batch ✏️
+- **Admin Orgs - Get an account limit** — `GET /v1/orgs/{orgId}/meters/{meterId}/limits/{accountId}` — Get an account limit
+- **Admin Orgs - Set an account limit** — `PUT /v1/orgs/{orgId}/meters/{meterId}/limits/{accountId}` — Set an account limit ✏️
+- **Admin Orgs - Delete an account limit** — `DELETE /v1/orgs/{orgId}/meters/{meterId}/limits/{accountId}` — Delete an account limit ✏️
+- **Admin Orgs - List account usage** — `GET /v1/orgs/{orgId}/meters/{meterId}/usage` — List account usage
+- **Admin Orgs - Get an account’s usage** — `GET /v1/orgs/{orgId}/meters/{meterId}/usage/{accountId}` — Get an account’s usage
