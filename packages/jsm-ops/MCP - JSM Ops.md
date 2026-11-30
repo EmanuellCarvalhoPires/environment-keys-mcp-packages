@@ -8,7 +8,7 @@ up: "[[MCP Tools]]"
 # MCP - JSM Ops
 
 - **Tools:** 0 (exposed: 0; the others via `run_vault_tool`)
-- **Requests only:** 245
+- **Requests only:** 248
 - **Instance:** `instance` parameter — notes tagged `atlassian/instance`
 - **Official documentation:** https://developer.atlassian.com/cloud/jira/service-desk-ops/rest/v2/
 
@@ -79,6 +79,9 @@ Legend: ✏️ writes data · 🔒 restricted (Connect/Forge app or OAuth) · �
 - **JSM Ops - Get escalation** — `GET /api/{cloudId}/v1/teams/{teamId}/escalations/{id}` — Get escalation
 - **JSM Ops - Delete escalation** — `DELETE /api/{cloudId}/v1/teams/{teamId}/escalations/{id}` — Delete escalation ✏️
 - **JSM Ops - Update escalation** — `PATCH /api/{cloudId}/v1/teams/{teamId}/escalations/{id}` — Update escalation ✏️
+- **JSM Ops - List global escalations** — `GET /api/{cloudId}/v1/escalations` — List global escalations
+- **JSM Ops - Create global escalation** — `POST /api/{cloudId}/v1/escalations` — Create global escalation ✏️
+- **JSM Ops - Get global escalation** — `GET /api/{cloudId}/v1/escalations/{id}` — Get global escalation
 
 ## Forwarding rules
 

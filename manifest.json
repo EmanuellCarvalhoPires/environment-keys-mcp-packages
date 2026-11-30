@@ -13,9 +13,9 @@
       "serviceTemplate": "templates/atlassian-instance.md",
       "requestCount": 61,
       "database": "mcp.db",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "specVersion": "1",
-      "updatedAt": "2026-11-10T20:14:37Z"
+      "updatedAt": "2026-11-30T17:45:55Z"
     },
     {
       "id": "automation",
@@ -47,7 +47,7 @@
       "database": "mcp.db",
       "version": "1.1.0",
       "specVersion": "2.0",
-      "updatedAt": "2026-11-10T20:14:37Z"
+      "updatedAt": "2026-11-30T17:45:55Z"
     },
     {
       "id": "confluence-v1",
@@ -137,15 +137,15 @@
       "logo": "jsm",
       "path": "packages/jsm-ops",
       "toolCount": 0,
-      "requestOnlyCount": 245,
+      "requestOnlyCount": 248,
       "serviceTag": "atlassian/instance",
       "serviceTemplate": "templates/atlassian-instance.md",
-      "requestCount": 245,
+      "requestCount": 248,
       "groupId": "jsm",
       "database": "mcp.db",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "specVersion": "1",
-      "updatedAt": "2026-11-10T20:14:38Z"
+      "updatedAt": "2026-11-30T17:45:55Z"
     },
     {
       "id": "jsw",
@@ -175,9 +175,9 @@
       "serviceTemplate": "templates/atlassian-instance.md",
       "requestCount": 607,
       "database": "mcp.db",
-      "version": "1.1.0",
-      "specVersion": "1001.0.0-SNAPSHOT-37bdb440188c5b94db5486d134b4d3bbf7517e25",
-      "updatedAt": "2026-11-10T20:14:31Z"
+      "version": "1.2.0",
+      "specVersion": "1001.0.0-SNAPSHOT-fdede1109e2d0cab741e6895506e4801abde54ad",
+      "updatedAt": "2026-11-30T17:45:49Z"
     },
     {
       "id": "scim",
@@ -266,14 +266,14 @@
       "logo": "admin",
       "path": "packages/admin-orgs",
       "toolCount": 0,
-      "requestOnlyCount": 51,
+      "requestOnlyCount": 63,
       "serviceTag": "atlassian/instance",
       "serviceTemplate": "templates/atlassian-instance.md",
-      "requestCount": 51,
+      "requestCount": 63,
       "database": "mcp.db",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "specVersion": "1.0",
-      "updatedAt": "2026-11-10T20:14:38Z"
+      "updatedAt": "2026-11-30T17:45:56Z"
     },
     {
       "id": "admin-users",
